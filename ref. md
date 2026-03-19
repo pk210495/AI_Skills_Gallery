@@ -1,0 +1,171 @@
+# Presentation Type Blueprints
+
+Slide-by-slide structures for each deck type. Pick the blueprint that matches the request, then customize with the user's actual content.
+
+---
+
+## 1. Architecture Overview
+
+**Purpose**: Explain a system — its components, data flow, design decisions, and trade-offs.  
+**Audience**: Technical peers, senior engineers, architects.  
+**Slide count**: 8–10
+
+| # | Slide | Content |
+|---|-------|---------|
+| 1 | **Title** | System name, one-line description, author |
+| 2 | **Problem Statement** | What breaks / what's slow / what's missing without this system |
+| 3 | **System Overview** | High-level block diagram — 5 components max, label data flows |
+| 4 | **Component Deep Dive: Core** | The most important or novel component; explain design choice |
+| 5 | **Component Deep Dive: Supporting Layer** | Memory, retrieval, tool use, or integration layer |
+| 6 | **Data Flow Walkthrough** | Step-by-step: input → processing → output, numbered arrows |
+| 7 | **Tech Stack** | Icon grid or table of all tools/frameworks used |
+| 8 | **Design Trade-offs** | What was chosen and why — 2–3 explicit trade-offs |
+| 9 | **Performance / Results** | Latency, accuracy, throughput, cost metrics |
+| 10 | **Next Steps** | Open questions, planned improvements, decisions needed |
+
+**Key visual**: Slide 3 architecture diagram is the centerpiece — invest time here.
+
+---
+
+## 2. Technical Proposal
+
+**Purpose**: Pitch a new system, framework, or initiative to decision-makers for approval or resources.  
+**Audience**: Mixed — technical + leadership.  
+**Slide count**: 8–12
+
+| # | Slide | Content |
+|---|-------|---------|
+| 1 | **Title** | Proposal name, one-sentence value proposition |
+| 2 | **The Problem** | Pain point with data/evidence — costs, failures, inefficiencies |
+| 3 | **Proposed Solution** | High-level architecture or approach — not implementation detail yet |
+| 4 | **Why Now** | Market timing, available tools, capability unlock |
+| 5 | **Architecture / Technical Plan** | Detailed system diagram or phased build plan |
+| 6 | **Key Technical Risks** | 2–3 hard problems and proposed mitigations |
+| 7 | **Resource Requirements** | Team, timeline, infra, cost estimate |
+| 8 | **Expected Outcomes** | Quantified impact: time saved, accuracy gain, cost reduction |
+| 9 | **Alternatives Considered** | Why not X? Why not Y? Shows rigor. |
+| 10 | **Recommendation & Ask** | Clear decision you need from this audience |
+
+**Key visual**: Slide 8 impact stat callouts — put the biggest number in the largest font.
+
+---
+
+## 3. Project Showcase
+
+**Purpose**: Present a completed project — what was built, how it works, what was learned.  
+**Audience**: Technical peers, team leads, or conference attendees.  
+**Slide count**: 8–10
+
+| # | Slide | Content |
+|---|-------|---------|
+| 1 | **Title** | Project name, one-line summary, your role |
+| 2 | **The Problem** | What you were solving — be specific, include scale |
+| 3 | **Approach** | Your methodology, key design choices, what made this non-trivial |
+| 4 | **System Architecture** | Diagram of what you built |
+| 5 | **Implementation Highlights** | 2–3 technically interesting details or challenges overcome |
+| 6 | **Results** | Before vs. after metrics — accuracy, cost, latency, scale |
+| 7 | **Demo / Screenshot** | Real output, UI, or log snippet from the system |
+| 8 | **Learnings** | What worked, what you'd do differently, surprises |
+| 9 | **Impact** | Business value, team adoption, downstream effects |
+| 10 | **What's Next** | Improvements, open-source plans, follow-on work |
+
+**Key visual**: Slide 6 — use a before/after split layout with metric callouts.
+
+**Prem's template language for ServiceNow RL project:**
+> "Architected a full-pipeline RL system for ServiceNow incident routing, automating traffic classification and delivering $7.5M in cost savings within 4 months."
+> Use this as the slide 2 problem/impact anchor if relevant.
+
+---
+
+## 4. Concept Explainer
+
+**Purpose**: Teach a concept, pattern, or framework — not a specific project.  
+**Audience**: Engineers learning the space, technical interviews, community talks.  
+**Slide count**: 6–10
+
+| # | Slide | Content |
+|---|-------|---------|
+| 1 | **Title** | Concept name + one-sentence definition |
+| 2 | **Why This Matters** | Where does this concept show up? What problem does it solve? |
+| 3 | **Mental Model** | Diagram or analogy — make the abstract concrete |
+| 4 | **How It Works: Step 1** | First key component or phase |
+| 5 | **How It Works: Step 2** | Second key component or phase |
+| 6 | **Real-World Example** | A concrete implementation or use case |
+| 7 | **Common Misconceptions** | What people get wrong, and why it matters |
+| 8 | **When to Use It** | Decision criteria — when is this the right tool? |
+| 9 | **Further Reading / Resources** | Links, papers, frameworks |
+
+**Key visual**: Slide 3 mental model diagram — keep it simple, label everything.
+
+**Prem's home territory for concept explainers:**
+- Agentic OS: configuring Linux via natural language chat
+- OpenClaw: open-source autonomous agent framework architecture
+- Multi-agent orchestration patterns
+- LLM API parameter tuning (temperature, top_p, etc.) for classification vs. generation tasks
+- BERT-based agentic RL for enterprise automation
+
+---
+
+## 5. Stakeholder Briefing
+
+**Purpose**: Business-facing summary of AI initiative status, capabilities, or recommendations.  
+**Audience**: Executives, product, operations — low technical depth, high business focus.  
+**Slide count**: 5–7 (keep it tight)
+
+| # | Slide | Content |
+|---|-------|---------|
+| 1 | **Title** | Initiative name, date, one-line status |
+| 2 | **TL;DR** | 3-bullet executive summary — what, so what, now what |
+| 3 | **Business Impact to Date** | Big numbers first — cost, time, revenue, risk reduction |
+| 4 | **What We Built** | Plain-language description, no jargon, maybe a simple diagram |
+| 5 | **Current Status** | Progress vs. plan, traffic light RAG status |
+| 6 | **Risks & Mitigations** | 2–3 flagged risks, each with a mitigation in plain language |
+| 7 | **Decision / Ask** | Exactly what you need from this audience |
+
+**Design note**: Use the "Architect Navy" palette. No code snippets. No acronyms without definitions.
+
+---
+
+## 6. Conference / Demo Talk
+
+**Purpose**: External presentation at a meetup, conference, or demo day.  
+**Audience**: Developer community, AI practitioners, potential collaborators.  
+**Slide count**: 10–15
+
+| # | Slide | Content |
+|---|-------|---------|
+| 1 | **Title** | Talk title, your name + 1-line bio |
+| 2 | **Hook** | Provocative question, surprising stat, or bold claim |
+| 3 | **Who I Am** | Brief credibility context — relevant projects, not a full CV |
+| 4 | **The Problem** | Vivid, relatable pain point |
+| 5 | **The Big Idea** | Your thesis or approach in one sentence |
+| 6 | **Architecture / System** | Diagram of what you built or are proposing |
+| 7–10 | **Story Arc / Walkthrough** | 3–4 key moments: challenge → decision → result |
+| 11 | **Live Demo (or Screenshot)** | Real system output — never fake demos |
+| 12 | **Results** | Metrics, impact, what this enables |
+| 13 | **Opinionated Take** | Your POV on where this space is going — be bold |
+| 14 | **Open Questions** | What you're still figuring out — invites conversation |
+| 15 | **Thank You / Contact** | GitHub, LinkedIn, next steps |
+
+**Key design**: Use "Agentic Teal" or "LLM Gradient". Title and hook slides should be full-bleed background with large centered text.
+
+---
+
+## Agentic OS — Special Blueprint
+
+For decks about Prem's Agentic OS concept (Linux OS configurable via natural language chat interface), use this specialized structure:
+
+| # | Slide | Content |
+|---|-------|---------|
+| 1 | **Title** | "Agentic OS: A Linux System You Configure by Talking to It" |
+| 2 | **The Vision** | What it feels like to use — demo the UX first |
+| 3 | **The Problem with Current OS Config** | Fragmented, command-heavy, not portable, fails non-experts |
+| 4 | **Architecture** | NL interface → intent parser → config layer → OS primitives |
+| 5 | **Key Technical Challenges** | State management, safety, ambiguity resolution |
+| 6 | **How Intents Map to Actions** | Examples: "make this machine quieter" → power profile changes |
+| 7 | **LLM Role in the Stack** | Where the model sits, what it handles vs. what it delegates |
+| 8 | **Security Model** | How dangerous commands are constrained |
+| 9 | **Prototype / Demo** | Current state, what works |
+| 10 | **Roadmap** | What's needed to make this production-viable |
+
+**Palette**: Charcoal Pro. Terminal-like aesthetic with monospace font accents for code snippets.
